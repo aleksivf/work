@@ -1,0 +1,1 @@
+/usr/bin/cc -fPIC -shared -Wl,--dependency-file=CMakeFiles/calc.dir/link.d -Wl,-soname,libcalc.so -o libcalc.so CMakeFiles/calc.dir/src/calc.c.o

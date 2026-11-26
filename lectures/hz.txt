@@ -1,0 +1,2 @@
+smth about double and float
+smth about <limits.h>

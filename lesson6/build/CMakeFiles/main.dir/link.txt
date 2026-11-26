@@ -1,0 +1,1 @@
+/usr/bin/cc -Wl,--dependency-file=CMakeFiles/main.dir/link.d CMakeFiles/main.dir/src/main.c.o -o main  -Wl,-rpath,/home/aleksiv/Work/lesson6/build/src/calc src/calc/libcalc.so

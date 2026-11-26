@@ -1,0 +1,1 @@
+/usr/bin/cc -Wl,--dependency-file=CMakeFiles/prog.dir/link.d CMakeFiles/prog.dir/src/main.c.o CMakeFiles/prog.dir/src/calc.c.o -o prog   -L/home/aleksiv/Work/lesson6/include

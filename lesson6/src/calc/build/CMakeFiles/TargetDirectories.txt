@@ -1,0 +1,3 @@
+/home/aleksiv/Work/lesson6/src/calc/build/CMakeFiles/calc.dir
+/home/aleksiv/Work/lesson6/src/calc/build/CMakeFiles/edit_cache.dir
+/home/aleksiv/Work/lesson6/src/calc/build/CMakeFiles/rebuild_cache.dir

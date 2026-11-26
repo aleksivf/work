@@ -1,0 +1,18 @@
+cc = gcc
+incflag = -Iinclude
+
+rule cc
+    command = $cc $incflag -c $in -o $out
+
+rule ld
+    command = $cc $in -o $out
+    description = link $in files to get $out
+
+build build/main.o: cc src/main.c
+build build/calc.o: cc src/calc.c 
+
+build bin/proj: ld build/main.o build/calc.o 
+
+build all: phony bin/proj 
+
+default all
