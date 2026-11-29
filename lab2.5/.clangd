@@ -1,0 +1,6 @@
+CompileFlags:
+  Compiler: C:/msys64/ucrt64/bin/gcc.exe
+  Add:
+    - "-xc"
+    - "-IC:/work/lab2.5/include"
+    - "-std=c11"
