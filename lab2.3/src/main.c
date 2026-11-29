@@ -54,6 +54,15 @@ int main() {
     get_inf(scientists_array, name, hirsch_index, i);
   }
 
+  char strings_array[dataset_count][MAX_LETTERS_COUNT];
+  convert_scientists_array_to_strings_array(scientists_array, strings_array, dataset_count);
+  
   puts("");
-  print_inf(scientists_array, dataset_count);
+  for (uchar i; i < dataset_count; ++i) {
+    printf("%s\n", strings_array[i]);
+  }
+
+
+  puts("");
+  // print_inf(scientists_array, dataset_count);
 }
