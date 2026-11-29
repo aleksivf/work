@@ -33,4 +33,6 @@ typedef unsigned char uchar;
 #define CITATIONS_COUNT_MIN 0
 #define WORKS_COUNT_MIN 1
 #define OUTPUT_FORMAT "%s: %d" ENDL
+#define MAX_DIGITS_COUNT 3
+#define NUMERAL_SYSTEM_BASE 10
 typedef int (*__compar_fn_t)(const void *, const void *);
