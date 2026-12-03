@@ -3,9 +3,6 @@ typedef struct {
   int hirsch_index;
 } Scientist;
 
-void make_Scientist_array(int dataset_count);
+char* scientist_inf_to_string(Scientist scientist, char scientist_inf[]);
 
-void print_inf(char scientists_array[][50], int dataset_count);
-
-void add_scientist_inf_to_scientists_array(
-    char name[], int hirsch_index, char scientists_array[][50], int scientist_number);
+void write_inf_to_scientists_array(Scientist scientists_array[], char name[], int hirsch_index, int index);

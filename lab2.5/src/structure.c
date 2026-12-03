@@ -1,7 +1,7 @@
 #include "structure.h"
 #include "literals.h"
 #include <complex.h>
-#include <string.h>
+#include <stdio.h>
 
 void write_inf_to_scientists_array(Scientist scientists_array[], char name[], int hirsch_index, int index) {
     for (int i = 0; i < MAX_LETTERS_COUNT - 1; ++i) {
@@ -15,22 +15,7 @@ void write_inf_to_scientists_array(Scientist scientists_array[], char name[], in
 }
 
 char* scientist_inf_to_string(Scientist scientist, char scientist_inf[]) {
-  int pos = 0;
-  strncpy(scientist_inf, scientist.name, sizeof(*scientist_inf) - 3 - MAX_DIGITS_COUNT);
-  scientist_inf[pos++] = ' ';
-  scientist_inf[pos++] = ':';
-  scientist_inf[pos++] = ' ';
-  char temp[MAX_DIGITS_COUNT];
-  int t = 0;
-  int number = scientist.hirsch_index;
-  while (number > 0) {
-    temp[t++] = (number % NUMERAL_SYSTEM_BASE) +
-                '0';
-    number /= NUMERAL_SYSTEM_BASE;
-  }
-  while (t > 0) {
-    scientist_inf[pos++] = temp[--t];
-  }
-  scientist_inf[pos] = '\0';
+  snprintf(scientist_inf, MAX_LETTERS_COUNT, "%s : %d",
+             scientist.name, scientist.hirsch_index);
   return scientist_inf;
 }

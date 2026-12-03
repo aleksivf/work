@@ -1,0 +1,3 @@
+lox : 3
+debil : 1
+daunich : 3

@@ -8,6 +8,7 @@ all : $(TARGET)
 
 $(TARGET) : $(OBJECTS)
 	mkdir -p bin
+	mkdir -p test
 	$(CC) $(OBJECTS) -o $(TARGET)
 
 build/%.o : src/%.c 
@@ -27,4 +28,8 @@ reboot : all-clean all
 
 abs-run : all-clean all run
 
-.PHONY: all clean all-clean run abs-run reboot
+test : $(TARGET)
+	./bin/prog <./test/test_in.txt 2>>log.txt >./test/test_out.txt
+
+
+.PHONY: all clean all-clean run abs-run reboot test

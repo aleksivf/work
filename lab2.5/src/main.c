@@ -55,5 +55,10 @@ int main() {
 
   }
 
-  puts("");
+  // puts("");
+  char scientist_inf[MAX_LETTERS_COUNT];
+  for (uchar i = 0; i < dataset_count; ++i) {
+    printf("%s\n", scientist_inf_to_string(scientists_array[i], scientist_inf));
+  }
+
 }
