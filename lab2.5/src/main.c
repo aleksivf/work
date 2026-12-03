@@ -17,7 +17,7 @@ int main() {
     _LOGF("DBG", DEBUG_DATASET_COUNT_INPUT_OUTPUT, dataset_count);
   }
 
-  char scientists_array[dataset_count][MAX_LETTERS_COUNT];
+  Scientist scientists_array[dataset_count];
 
   for (uchar i = 0; i < dataset_count; ++i) {
 
@@ -51,10 +51,9 @@ int main() {
 
     int hirsch_index = calc_hirsch_index(citations_count_array, works_count);
 
-    add_scientist_inf_to_scientists_array(name, hirsch_index, scientists_array, i);
+    write_inf_to_scientists_array(scientists_array, name, hirsch_index, i);
 
   }
 
   puts("");
-  print_inf(scientists_array, dataset_count);
 }

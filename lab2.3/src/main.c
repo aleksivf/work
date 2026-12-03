@@ -17,9 +17,9 @@ int main() {
   }
 
   Scientist scientists_array[dataset_count];
-  
+
   for (uchar i = 0; i < dataset_count; ++i) {
-    
+
     char name[MAX_LETTERS_COUNT];
     int works_count;
 
@@ -49,11 +49,10 @@ int main() {
     }
 
     int hirsch_index = calc_hirsch_index(citations_count_array, works_count);
-    
 
     get_inf(scientists_array, name, hirsch_index, i);
+
   }
 
-  puts("");
-  print_inf(scientists_array, dataset_count);
+
 }

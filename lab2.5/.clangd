@@ -1,8 +1,8 @@
 CompileFlags:
-  Compiler: C:/msys64/ucrt64/bin/gcc.exe
+  Compiler: /usr/bin/gcc
   Add:
     - "-xc"
-    - "-IC:/work/lab2.5/include"
+    - "-I/home/aleksiv/Work/lab2.5/include" 
     - "-std=c11"
 
 # Для линукса поменять нада (((
